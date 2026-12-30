@@ -1,5 +1,6 @@
 // Import styles
 import '../styles/main.css';
+import { pricing, SHIPPING_COST, UNIT_PRICE_CRC } from './catalog.js';
 
 // Constants
 const API_BASE_URL = '/api'; // Vercel serverless functions
@@ -90,7 +91,7 @@ function setupViewContentObserver() {
         content_ids: ['deepclean'],
         content_name: 'DeepClean - Limpiador de Oídos WiFi HD',
         content_type: 'product',
-        value: 15900,
+        value: UNIT_PRICE_CRC,
         currency: 'CRC'
       });
       observer.disconnect();
@@ -101,18 +102,6 @@ function setupViewContentObserver() {
 
 // Capture fbclid on page load
 captureFbclid();
-
-// Pricing structure - MUST match backend pricing
-const pricing = {
-  1: 15900,  // 1 unit: ₡15,900
-  2: 28900,  // 2 units: ₡28,900 (₡14,450 each)
-  3: 39900,  // 3 units: ₡39,900 (₡13,300 each)
-  4: 49900,  // 4 units: ₡49,900 (₡12,475 each)
-  5: 58900   // 5 units: ₡58,900 (₡11,780 each)
-};
-
-// Shipping is always FREE
-const SHIPPING_COST = 0;
 
 /** Deterministic CRC display matching site copy: ₡15.900 */
 function formatCRC(amount) {

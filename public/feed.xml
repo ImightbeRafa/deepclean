@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+  <channel>
+    <title>DeepClean Product Feed</title>
+    <link>https://www.deepclean.shopping/</link>
+    <description>DeepClean — catálogo para Google Merchant Center</description>
+    <item>
+      <g:id>deepclean-blanco</g:id>
+      <g:item_group_id>deepclean</g:item_group_id>
+      <g:title>DeepClean – Limpiador de Oídos Inalámbrico con Cámara WiFi HD - Blanco</g:title>
+      <g:description>DeepClean: Limpiador de oídos inalámbrico con cámara HD 1080p, WiFi 2.4GHz, 6 luces LED, IP67. Incluye 8 accesorios + envío gratis a todo Costa Rica. Entrega en 2–3 días.</g:description>
+      <g:link>https://www.deepclean.shopping/</g:link>
+      <g:image_link>https://www.deepclean.shopping/images/product.png</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>15900 CRC</g:price>
+      <g:brand>DeepClean</g:brand>
+      <g:condition>new</g:condition>
+      <g:color>Blanco</g:color>
+    </item>
+    <item>
+      <g:id>deepclean-negro</g:id>
+      <g:item_group_id>deepclean</g:item_group_id>
+      <g:title>DeepClean – Limpiador de Oídos Inalámbrico con Cámara WiFi HD - Negro</g:title>
+      <g:description>DeepClean: Limpiador de oídos inalámbrico con cámara HD 1080p, WiFi 2.4GHz, 6 luces LED, IP67. Incluye 8 accesorios + envío gratis a todo Costa Rica. Entrega en 2–3 días.</g:description>
+      <g:link>https://www.deepclean.shopping/</g:link>
+      <g:image_link>https://www.deepclean.shopping/images/product.png</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>15900 CRC</g:price>
+      <g:brand>DeepClean</g:brand>
+      <g:condition>new</g:condition>
+      <g:color>Negro</g:color>
+    </item>
+  </channel>
+</rss>
